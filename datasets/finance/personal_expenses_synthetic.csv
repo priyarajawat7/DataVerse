@@ -1,0 +1,213 @@
+date,category,amount,payment_method
+2024-01-09,Groceries,884.31,Card
+2024-01-04,Groceries,1053.9,Bank Transfer
+2024-01-23,Groceries,536.81,Bank Transfer
+2024-01-15,Groceries,787.78,Cash
+2024-01-23,Groceries,1277.47,Cash
+2024-01-14,Rent,12000.0,Card
+2024-01-21,Dining,517.05,Bank Transfer
+2024-01-09,Dining,222.1,UPI
+2024-01-04,Transport,213.96,Bank Transfer
+2024-01-16,Transport,203.59,Cash
+2024-01-24,Entertainment,272.3,Bank Transfer
+2024-01-15,Entertainment,387.93,Cash
+2024-01-20,Utilities,744.92,Card
+2024-01-03,Utilities,544.44,Card
+2024-02-11,Groceries,680.86,Bank Transfer
+2024-02-09,Groceries,815.64,Bank Transfer
+2024-02-15,Groceries,926.86,Card
+2024-02-10,Rent,12000.0,UPI
+2024-02-13,Dining,10.0,Cash
+2024-02-24,Dining,344.16,Bank Transfer
+2024-02-17,Transport,157.16,Bank Transfer
+2024-02-01,Transport,167.58,Cash
+2024-02-06,Entertainment,114.16,UPI
+2024-02-09,Entertainment,365.33,UPI
+2024-02-16,Utilities,861.54,Card
+2024-02-10,Utilities,715.29,UPI
+2024-02-17,Utilities,516.42,Bank Transfer
+2024-02-17,Utilities,795.68,Card
+2024-03-12,Groceries,798.47,Card
+2024-03-11,Groceries,642.87,UPI
+2024-03-01,Groceries,845.71,Bank Transfer
+2024-03-25,Rent,12000.0,Bank Transfer
+2024-03-05,Dining,340.86,Cash
+2024-03-01,Dining,283.79,Cash
+2024-03-19,Transport,324.33,Cash
+2024-03-15,Transport,245.76,Card
+2024-03-16,Transport,248.32,Cash
+2024-03-28,Transport,396.2,Cash
+2024-03-27,Transport,216.12,Bank Transfer
+2024-03-13,Entertainment,229.1,Cash
+2024-03-01,Entertainment,266.59,Card
+2024-03-21,Entertainment,380.49,Bank Transfer
+2024-03-26,Entertainment,353.58,Bank Transfer
+2024-03-14,Utilities,359.06,Cash
+2024-03-24,Utilities,553.03,Card
+2024-04-24,Groceries,970.98,UPI
+2024-04-15,Groceries,1046.31,UPI
+2024-04-08,Groceries,916.03,Bank Transfer
+2024-04-15,Groceries,731.54,Cash
+2024-04-03,Rent,12000.0,Bank Transfer
+2024-04-14,Dining,307.79,UPI
+2024-04-18,Dining,312.98,Card
+2024-04-18,Transport,155.63,UPI
+2024-04-25,Transport,233.49,UPI
+2024-04-10,Transport,298.13,UPI
+2024-04-25,Entertainment,280.8,Bank Transfer
+2024-04-20,Entertainment,271.31,Bank Transfer
+2024-04-12,Entertainment,314.72,Bank Transfer
+2024-04-21,Entertainment,139.95,Cash
+2024-04-16,Utilities,194.43,Card
+2024-04-16,Utilities,506.78,Bank Transfer
+2024-05-09,Groceries,941.4,UPI
+2024-05-22,Groceries,886.01,Card
+2024-05-02,Groceries,335.2,Card
+2024-05-03,Rent,12000.0,Bank Transfer
+2024-05-10,Dining,395.47,UPI
+2024-05-10,Dining,368.7,Bank Transfer
+2024-05-18,Transport,76.6,Bank Transfer
+2024-05-09,Transport,139.13,Bank Transfer
+2024-05-06,Transport,179.42,Bank Transfer
+2024-05-01,Transport,137.42,Card
+2024-05-03,Transport,223.76,Bank Transfer
+2024-05-13,Entertainment,169.73,Cash
+2024-05-22,Entertainment,241.18,Card
+2024-05-23,Entertainment,301.13,Card
+2024-05-15,Utilities,523.37,UPI
+2024-05-23,Utilities,438.94,Cash
+2024-05-14,Utilities,341.01,UPI
+2024-05-11,Utilities,480.65,Cash
+2024-06-13,Groceries,435.44,UPI
+2024-06-13,Groceries,776.42,UPI
+2024-06-20,Groceries,999.75,Card
+2024-06-24,Groceries,1106.23,Bank Transfer
+2024-06-16,Rent,12000.0,Card
+2024-06-27,Dining,295.0,Bank Transfer
+2024-06-15,Dining,600.67,Cash
+2024-06-11,Dining,424.01,Card
+2024-06-17,Dining,343.95,Bank Transfer
+2024-06-21,Transport,184.59,UPI
+2024-06-24,Transport,188.06,Bank Transfer
+2024-06-28,Entertainment,397.41,Cash
+2024-06-01,Entertainment,250.96,Cash
+2024-06-21,Entertainment,236.16,UPI
+2024-06-23,Utilities,657.12,Cash
+2024-06-20,Utilities,678.76,Card
+2024-06-28,Utilities,881.57,Card
+2024-07-23,Groceries,814.78,Bank Transfer
+2024-07-15,Groceries,926.79,Cash
+2024-07-18,Groceries,580.19,Bank Transfer
+2024-07-24,Groceries,1031.55,Card
+2024-07-17,Groceries,737.16,UPI
+2024-07-28,Rent,12000.0,UPI
+2024-07-04,Dining,300.66,Bank Transfer
+2024-07-01,Dining,286.8,Card
+2024-07-14,Dining,496.79,Card
+2024-07-05,Dining,269.26,Cash
+2024-07-07,Transport,230.49,UPI
+2024-07-10,Transport,282.33,Bank Transfer
+2024-07-21,Transport,120.77,Cash
+2024-07-16,Transport,196.54,Bank Transfer
+2024-07-07,Entertainment,92.2,Bank Transfer
+2024-07-28,Entertainment,84.26,Card
+2024-07-04,Entertainment,308.97,Card
+2024-07-02,Utilities,813.16,Bank Transfer
+2024-07-27,Utilities,740.46,UPI
+2024-07-16,Utilities,368.21,Bank Transfer
+2024-07-15,Utilities,554.52,Cash
+2024-07-12,Utilities,764.33,Cash
+2024-08-20,Groceries,904.6,UPI
+2024-08-23,Groceries,775.27,Bank Transfer
+2024-08-25,Groceries,1122.34,Card
+2024-08-14,Groceries,1143.69,Cash
+2024-08-24,Rent,12000.0,Card
+2024-08-04,Dining,314.41,Bank Transfer
+2024-08-12,Dining,168.14,UPI
+2024-08-21,Dining,206.7,Cash
+2024-08-05,Dining,307.7,Card
+2024-08-02,Dining,386.22,Bank Transfer
+2024-08-23,Transport,162.95,Bank Transfer
+2024-08-11,Transport,272.55,Card
+2024-08-14,Transport,224.51,Cash
+2024-08-22,Transport,96.67,UPI
+2024-08-14,Entertainment,315.51,Card
+2024-08-08,Entertainment,125.61,Card
+2024-08-14,Entertainment,311.28,Bank Transfer
+2024-08-25,Utilities,580.75,UPI
+2024-08-04,Utilities,653.51,Card
+2024-08-15,Utilities,554.33,Bank Transfer
+2024-08-07,Utilities,666.97,UPI
+2024-09-10,Groceries,910.08,Cash
+2024-09-12,Groceries,821.93,UPI
+2024-09-15,Groceries,503.6,Cash
+2024-09-01,Groceries,669.89,Bank Transfer
+2024-09-26,Groceries,1292.05,Cash
+2024-09-13,Rent,12000.0,UPI
+2024-09-05,Dining,420.69,Card
+2024-09-08,Dining,149.64,Cash
+2024-09-13,Dining,490.63,Card
+2024-09-05,Transport,192.39,Card
+2024-09-06,Transport,204.64,Card
+2024-09-22,Transport,169.22,Bank Transfer
+2024-09-15,Transport,208.32,Cash
+2024-09-22,Transport,161.35,UPI
+2024-09-17,Entertainment,107.84,UPI
+2024-09-23,Entertainment,374.06,Cash
+2024-09-15,Entertainment,45.51,Cash
+2024-09-13,Utilities,661.46,Card
+2024-09-19,Utilities,687.18,Bank Transfer
+2024-09-08,Utilities,476.05,UPI
+2024-10-11,Groceries,1245.32,Bank Transfer
+2024-10-09,Groceries,1319.15,Bank Transfer
+2024-10-06,Rent,12000.0,Cash
+2024-10-15,Dining,458.86,Card
+2024-10-25,Dining,467.74,UPI
+2024-10-25,Transport,137.41,Card
+2024-10-20,Transport,47.14,UPI
+2024-10-07,Transport,203.77,UPI
+2024-10-12,Transport,193.02,UPI
+2024-10-04,Entertainment,259.41,Cash
+2024-10-25,Entertainment,242.6,UPI
+2024-10-18,Utilities,630.48,Bank Transfer
+2024-10-17,Utilities,480.05,UPI
+2024-10-08,Utilities,517.95,Bank Transfer
+2024-10-02,Utilities,592.56,Card
+2024-10-21,Utilities,802.1,Card
+2024-11-03,Groceries,757.22,Card
+2024-11-22,Groceries,456.26,Card
+2024-11-11,Rent,12000.0,Bank Transfer
+2024-11-18,Dining,360.52,Bank Transfer
+2024-11-16,Dining,470.92,Card
+2024-11-22,Dining,102.83,Bank Transfer
+2024-11-12,Dining,570.21,UPI
+2024-11-12,Transport,139.44,Cash
+2024-11-28,Transport,147.56,Cash
+2024-11-16,Transport,50.31,Card
+2024-11-05,Entertainment,218.14,Bank Transfer
+2024-11-13,Entertainment,289.39,Bank Transfer
+2024-11-25,Utilities,757.81,Bank Transfer
+2024-11-26,Utilities,590.42,Bank Transfer
+2024-11-11,Utilities,903.32,Cash
+2024-11-12,Utilities,606.95,Bank Transfer
+2024-12-27,Groceries,736.8,Cash
+2024-12-23,Groceries,868.19,Bank Transfer
+2024-12-23,Groceries,857.14,Bank Transfer
+2024-12-27,Groceries,577.31,Cash
+2024-12-07,Groceries,834.1,Cash
+2024-12-20,Rent,12000.0,Cash
+2024-12-07,Dining,308.9,UPI
+2024-12-14,Dining,128.4,Cash
+2024-12-27,Dining,563.46,Bank Transfer
+2024-12-23,Dining,291.04,UPI
+2024-12-19,Dining,555.11,Card
+2024-12-06,Transport,204.36,Card
+2024-12-21,Transport,163.7,Card
+2024-12-08,Transport,314.08,Bank Transfer
+2024-12-05,Entertainment,298.29,Bank Transfer
+2024-12-18,Entertainment,198.46,UPI
+2024-12-11,Entertainment,287.77,UPI
+2024-12-14,Entertainment,229.74,UPI
+2024-12-08,Entertainment,60.17,UPI
+2024-12-26,Utilities,685.08,UPI
+2024-12-10,Utilities,310.11,UPI
